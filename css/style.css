@@ -879,6 +879,14 @@ section[style*="var(--slate)"] .section-eyebrow {
   color: var(--teal);
 }
 
+/* Keep the desktop nav on one line between the mobile breakpoint and wide screens */
+@media (max-width: 1200px) and (min-width: 641px) {
+  .nav-logo img { width: 170px; }
+  .nav-links { gap: 1.1rem; }
+  .nav-links a { font-size: 0.74rem; letter-spacing: 0.05em; white-space: nowrap; }
+  nav .nav-cta { padding: 0.55rem 0.9rem; }
+}
+
 /* ── RESPONSIVE ── */
 @media (max-width: 960px) {
   nav:not(.gallery-pagination) { padding: 1.25rem 1.5rem; }

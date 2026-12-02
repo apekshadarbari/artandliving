@@ -351,6 +351,67 @@
     <nav class="gallery-pagination" id="galleryPagination" aria-label="Gallery pages"></nav>
   </section>
 
+  <!-- More things with art: merchandise printed with the paintings, sold in the shop -->
+  <section id="artOnProducts" class="aop-section">
+    <style>
+      .aop-section { background: var(--midnight); padding: 7rem 2rem 8rem; text-align: center; }
+      .aop-section .section-eyebrow { color: var(--clay); }
+      .aop-title { font-family: var(--font-display); font-weight: 400; color: var(--slate); font-size: clamp(2.2rem, 4.5vw, 3.4rem); margin: 0.6rem 0 1.2rem; }
+      .aop-title em { color: var(--clay); }
+      .aop-intro { max-width: 620px; margin: 0 auto 4rem; color: rgba(242,224,215,0.78); line-height: 1.85; font-size: 1.02rem; }
+      .aop-grid { max-width: 1060px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem 2.5rem; }
+      .aop-card { text-decoration: none; color: inherit; display: block; }
+      .aop-img { aspect-ratio: 1 / 1; overflow: hidden; background: var(--slate); box-shadow: 0 24px 48px rgba(0,0,0,0.4); }
+      .aop-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.55s ease; }
+      .aop-card:hover .aop-img img { transform: scale(1.04); }
+      .aop-name { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--slate); margin-top: 1.3rem; }
+      .aop-type { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(242,224,215,0.6); margin-top: 0.4rem; }
+      .aop-cta { margin-top: 4rem; }
+      @media (max-width: 820px) { .aop-grid { grid-template-columns: repeat(2, 1fr); gap: 2.25rem 1.5rem; } .aop-section { padding: 5rem 1.25rem 5.5rem; } }
+    </style>
+    <span class="section-eyebrow">Wear it, carry it, live with it</span>
+    <h2 class="aop-title">More things <em>with art</em></h2>
+    <p class="aop-intro">
+      Some of the paintings travel beyond the canvas. Cushions, totes, backpacks, notebooks and more, each printed with my original work and made to order, so a little of the art can come into your everyday.
+    </p>
+    <div class="aop-grid">
+      <a class="aop-card" href="https://shop.apekshadarbari.com/shop/p/art-cushion-winter">
+        <div class="aop-img"><img src="https://images.squarespace-cdn.com/content/v1/6ad8f846c3162d20343dbe65/1794789655476-W6EU62C9CRZ8WGUHAMYH/all-over-print-basic-pillow-18x18-front-6afa5109eecd7.jpg?format=750w" alt="Winter Art Cushion" loading="lazy" /></div>
+        <h3 class="aop-name">Winter Art Cushion</h3>
+        <p class="aop-type">Cushions</p>
+      </a>
+      <a class="aop-card" href="https://shop.apekshadarbari.com/shop/p/scandal-crossbody-bag">
+        <div class="aop-img"><img src="https://images.squarespace-cdn.com/content/v1/6ad8f846c3162d20343dbe65/1794791086434-BCKEVRMKE42NMBYJ3KKS/all-over-print-crossbody-bag-black-back-6afa569a3d1d5.jpg?format=750w" alt="Scandal Crossbody Bag" loading="lazy" /></div>
+        <h3 class="aop-name">Scandal Crossbody Bag</h3>
+        <p class="aop-type">Bags</p>
+      </a>
+      <a class="aop-card" href="https://shop.apekshadarbari.com/shop/p/seep-market-tote-bag">
+        <div class="aop-img"><img src="https://images.squarespace-cdn.com/content/v1/6ad8f846c3162d20343dbe65/1796096343092-8GI7J7XHDLR31Y889Z9Z/stream?format=750w" alt="Seep Market Tote" loading="lazy" /></div>
+        <h3 class="aop-name">Seep Market Tote</h3>
+        <p class="aop-type">Totes</p>
+      </a>
+      <a class="aop-card" href="https://shop.apekshadarbari.com/shop/p/eve-backpack">
+        <div class="aop-img"><img src="https://images.squarespace-cdn.com/content/v1/6ad8f846c3162d20343dbe65/1796096526859-TSRROUP6KAEIAF8QOFPE/stream?format=750w" alt="Eve Backpack" loading="lazy" /></div>
+        <h3 class="aop-name">Eve Backpack</h3>
+        <p class="aop-type">Backpacks</p>
+      </a>
+      <a class="aop-card" href="https://shop.apekshadarbari.com/shop/p/scandal-throw-blanket">
+        <div class="aop-img"><img src="https://images.squarespace-cdn.com/content/v1/6ad8f846c3162d20343dbe65/1796101509486-WWB3BE1CX53DT0IRHOYZ/throw-blanket-30x40-front-6b0e5579720c9.jpg?format=750w" alt="Scandal Throw Blanket" loading="lazy" /></div>
+        <h3 class="aop-name">Scandal Throw Blanket</h3>
+        <p class="aop-type">Blankets</p>
+      </a>
+      <a class="aop-card" href="https://shop.apekshadarbari.com/shop/p/phoenix-spiral-notebook">
+        <div class="aop-img"><img src="https://images.squarespace-cdn.com/content/v1/6ad8f846c3162d20343dbe65/1796096496310-VRMWCDWA9PJOJ5VQEJUQ/stream?format=750w" alt="Phoenix Notebook" loading="lazy" /></div>
+        <h3 class="aop-name">Phoenix Notebook</h3>
+        <p class="aop-type">Notebooks</p>
+      </a>
+    </div>
+    <div class="aop-cta">
+      <a class="btn-clay" href="https://shop.apekshadarbari.com/shop">Visit the shop</a>
+    </div>
+  </section>
+
+
   <!-- Lightbox / detail view (no purchase action) -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork detail">
     <div class="lightbox-inner">
@@ -379,8 +440,8 @@
     <div class="form-modal-inner">
       <button class="form-modal-close" id="priceModalClose" aria-label="Close">&times;</button>
       <p class="section-eyebrow" style="color: var(--clay);">Inquiry</p>
-      <h3 class="form-modal-title">Request the price for <em id="priceModalPiece">this piece</em></h3>
-      <p class="form-modal-note">Leave your details and I'll be in touch with pricing and anything else you'd like to know. No payment now, this is just an inquiry.</p>
+      <h3 class="form-modal-title"><span id="priceModalLead">Request the price for </span><em id="priceModalPiece">this piece</em></h3>
+      <p class="form-modal-note" id="priceModalNote">Leave your details and I'll be in touch with pricing and anything else you'd like to know. No payment now, this is just an inquiry.</p>
       <form name="price-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="gallery-form">
         <input type="hidden" name="form-name" value="price-request" />
         <input type="hidden" name="piece-title" id="pricePieceTitle" value="" />
@@ -528,7 +589,7 @@
         thickness: item.thickness || '',
         description: item.description || '',
         medium: medium,
-        status: STATUS_DEFAULT
+        status: item.category === 'prints' ? 'Made to order' : (item.status === 'sold' ? 'Sold' : STATUS_DEFAULT)
       };
     }
 
@@ -540,8 +601,10 @@
       // Print pricing (paper vs. canvas) isn't finalized yet - show "Coming soon" for now.
       // Size/price data still lives in gallery-data.json, ready to switch back on later.
       const actionHTML = isPrint
-        ? `<p class="g-card-sizes">Coming soon</p>`
-        : (item.shopUrl
+        ? `<p class="g-card-sizes">From $${esc(String(Math.min(...(item.sizes||[{price:45}]).map(s=>s.price))))} &middot; Made to order</p>`
+        : (item.status === 'sold'
+          ? `<p class="g-card-sizes">Sold</p>`
+          : item.shopUrl
             ? `<a class="btn-clay g-buy" href="${esc(item.shopUrl)}">Buy</a>`
             : `<button type="button" class="g-request">Request price</button>`);
       return `
@@ -635,9 +698,10 @@
         .join('');
     }
 
-    function comingSoonHTML() {
-      // Print sizing/pricing (paper vs. canvas) isn't finalized yet.
-      return `<p class="lightbox-sizes-note" style="margin-top: 0;">Sizes and pricing coming soon.</p>`;
+    function printSizesHTML(item) {
+      const rows = (item.sizes || []).map(s =>
+        `<div class="lightbox-meta-row"><span class="lightbox-meta-label">${esc(s.label)}</span><span class="lightbox-meta-value">$${esc(String(s.price))} CAD</span></div>`).join('');
+      return rows + `<p class="lightbox-sizes-note">Signed, archival quality, made to order. Tracked shipping within Canada is a flat $15 per order. Please allow time for printing; I will confirm timing when you order.</p>`;
     }
 
     function openLightbox(item) {
@@ -653,16 +717,21 @@
 
       const isPrint = item.category === 'prints';
       if (isPrint) {
-        lbSizes.innerHTML = comingSoonHTML();
+        lbSizes.innerHTML = printSizesHTML(item);
         lbSizes.style.display = 'block';
-        lbActions.style.display = 'none';
+        lbActions.style.display = '';
+        lbBuy.style.display = 'none';
+        lbRequestBtn.style.display = '';
+        lbRequestBtn.textContent = 'Order this print';
       } else {
         lbSizes.style.display = 'none';
         lbActions.style.display = '';
+        lbRequestBtn.textContent = 'Request price';
         // Originals with a shop page show Buy; the rest keep Request price.
         lbBuy.href = item.shopUrl || '#';
-        lbBuy.style.display = item.shopUrl ? '' : 'none';
-        lbRequestBtn.style.display = item.shopUrl ? 'none' : '';
+        const soldItem = item.status === 'sold';
+        lbBuy.style.display = (item.shopUrl && !soldItem) ? '' : 'none';
+        lbRequestBtn.style.display = (item.shopUrl || soldItem) ? 'none' : '';
       }
 
       lb.classList.add('open');
@@ -681,6 +750,11 @@
       // behind the price form.
       if (lb.classList.contains('open')) lb.classList.remove('open');
       const p = pieceOf(item);
+      const isPrintItem = item.category === 'prints';
+      document.getElementById('priceModalLead').textContent = isPrintItem ? 'Order the print of ' : 'Request the price for ';
+      document.getElementById('priceModalNote').textContent = isPrintItem
+        ? "Tell me which size you'd like and where it's going. Prints are made to order, so I'll confirm timing and send payment details. No payment now."
+        : "Leave your details and I'll be in touch with pricing and anything else you'd like to know. No payment now, this is just an inquiry.";
       priceModalPiece.textContent = p.title;
       pricePieceTitle.value = p.title; // hidden field so the inquiry names the piece
       priceModal.classList.add('open');

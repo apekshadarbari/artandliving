@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /pages/shop.html
 
 Sitemap: https://apekshadarbari.com/sitemap.xml

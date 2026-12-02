@@ -1,6 +1,21 @@
 {
   "originals": [
     {
+      "id": "apparent",
+      "filename": "Apparent.jpg",
+      "title": "Apparent",
+      "medium": "Acrylic on canvas",
+      "dimensions": "12 x 16 in",
+      "thickness": "0.7 in",
+      "description": "What do you see?",
+      "width": 1343,
+      "height": 1800,
+      "orientation": "portrait",
+      "price": "$550 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/apparent"
+    },
+    {
       "id": "beach",
       "filename": "Beach.jpg",
       "title": "Beach",
@@ -11,9 +26,9 @@
       "width": 3703,
       "height": 4926,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/beach"
+      "price": "$690 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/beach"
     },
     {
       "id": "blackhole",
@@ -26,9 +41,9 @@
       "width": 4841,
       "height": 3765,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/blackhole"
+      "price": "$390 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/blackhole"
     },
     {
       "id": "defiance",
@@ -41,9 +56,9 @@
       "width": 1100,
       "height": 858,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/defiance"
+      "price": "$330 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/defiance"
     },
     {
       "id": "eve",
@@ -56,9 +71,9 @@
       "width": 1084,
       "height": 1100,
       "orientation": "square",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/eve"
+      "price": "$480 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/eve"
     },
     {
       "id": "flow",
@@ -71,9 +86,9 @@
       "width": 2951,
       "height": 5924,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/flow"
+      "price": "$380 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/flow"
     },
     {
       "id": "flux",
@@ -86,9 +101,24 @@
       "width": 539,
       "height": 1100,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/flux"
+      "price": "$460 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/flux"
+    },
+    {
+      "id": "gilded-blues",
+      "filename": "Gilded Blues.jpg",
+      "title": "Gilded Blues",
+      "medium": "Acrylic on canvas",
+      "dimensions": "16 x 20 in",
+      "thickness": "0.7 in",
+      "description": "Sadness, adorned.",
+      "width": 1429,
+      "height": 1800,
+      "orientation": "portrait",
+      "price": "$820 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/gilded-blues"
     },
     {
       "id": "homesick",
@@ -101,9 +131,9 @@
       "width": 2496,
       "height": 3095,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/homesick"
+      "price": "$820 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/homesick"
     },
     {
       "id": "phoenix",
@@ -116,9 +146,8 @@
       "width": 533,
       "height": 1100,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/phoenix"
+      "price": "$380 CAD",
+      "status": "sold"
     },
     {
       "id": "pinkurple-1",
@@ -131,9 +160,9 @@
       "width": 1879,
       "height": 5634,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/pinkurple-1"
+      "price": "$550 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/pinkurple-1"
     },
     {
       "id": "pinkurple-2",
@@ -146,9 +175,9 @@
       "width": 1888,
       "height": 5705,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/pinkurple-2"
+      "price": "$550 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/pinkurple-2"
     },
     {
       "id": "profane",
@@ -161,9 +190,9 @@
       "width": 550,
       "height": 1100,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/profane"
+      "price": "$750 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/profane"
     },
     {
       "id": "radiant-ferocity",
@@ -176,9 +205,9 @@
       "width": 546,
       "height": 1100,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/radiant-ferocity"
+      "price": "$460 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/radiant-ferocity"
     },
     {
       "id": "ripples",
@@ -191,9 +220,9 @@
       "width": 3874,
       "height": 5202,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/ripples"
+      "price": "$390 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/ripples"
     },
     {
       "id": "scandal",
@@ -206,9 +235,8 @@
       "width": 1100,
       "height": 850,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/scandal"
+      "price": "$330 CAD",
+      "status": "sold"
     },
     {
       "id": "seep",
@@ -221,9 +249,24 @@
       "width": 1100,
       "height": 855,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/seep"
+      "price": "$330 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/seep"
+    },
+    {
+      "id": "silent-supernova",
+      "filename": "Silent Supernova.jpg",
+      "title": "Silent Supernova",
+      "medium": "Acrylic on canvas",
+      "dimensions": "20 x 16 in",
+      "thickness": "1.5 in",
+      "description": "Imploding, quietly.",
+      "width": 1800,
+      "height": 1429,
+      "orientation": "landscape",
+      "price": "$820 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/silent-supernova"
     },
     {
       "id": "smoke-and-stone",
@@ -236,9 +279,9 @@
       "width": 1100,
       "height": 1100,
       "orientation": "square",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/smoke-and-stone"
+      "price": "$330 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/smoke-and-stone"
     },
     {
       "id": "splunk",
@@ -251,9 +294,9 @@
       "width": 850,
       "height": 1100,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/splunk"
+      "price": "$330 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/splunk"
     },
     {
       "id": "surge",
@@ -262,13 +305,13 @@
       "medium": "Acrylic on canvas",
       "dimensions": "20 x 10 in",
       "thickness": "0.7 in",
-      "description": "",
+      "description": "Rise & soar. Channel your power.",
       "width": 735,
       "height": 1500,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/surge"
+      "price": "$350 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/surge"
     },
     {
       "id": "tender",
@@ -281,9 +324,24 @@
       "width": 542,
       "height": 1100,
       "orientation": "tall",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/tender"
+      "price": "$600 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/tender"
+    },
+    {
+      "id": "the-eye",
+      "filename": "The Eye.jpg",
+      "title": "The Eye",
+      "medium": "Acrylic on canvas",
+      "dimensions": "24 x 21 in",
+      "thickness": "0.7 in",
+      "description": "Hold on to the light.",
+      "width": 1800,
+      "height": 1508,
+      "orientation": "landscape",
+      "price": "$980 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/the-eye"
     },
     {
       "id": "winter",
@@ -296,9 +354,9 @@
       "width": 1100,
       "height": 872,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
-      "shopUrl": "https://www.shop.apekshadarbari.com/shop/p/winter"
+      "price": "$680 CAD",
+      "status": "for_sale",
+      "shopUrl": "https://shop.apekshadarbari.com/shop/p/winter"
     }
   ],
   "prints": [
@@ -310,20 +368,16 @@
       "width": 820,
       "height": 1100,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -335,20 +389,16 @@
       "width": 827,
       "height": 1100,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -360,20 +410,16 @@
       "width": 1999,
       "height": 1545,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -385,20 +431,16 @@
       "width": 1999,
       "height": 1545,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -410,20 +452,16 @@
       "width": 1084,
       "height": 1100,
       "orientation": "square",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -437,20 +475,16 @@
       "width": 873,
       "height": 1100,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -462,20 +496,16 @@
       "width": 819,
       "height": 1100,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -487,20 +517,16 @@
       "width": 1999,
       "height": 1545,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -512,20 +538,12 @@
       "width": 850,
       "height": 1100,
       "orientation": "portrait",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
-        },
-        {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
         }
       ]
     },
@@ -537,20 +555,16 @@
       "width": 2000,
       "height": 1000,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     },
@@ -562,20 +576,16 @@
       "width": 1999,
       "height": 1545,
       "orientation": "landscape",
-      "price": "Price on request",
-      "status": "not_set",
+      "price": "From $45 CAD",
+      "status": "made_to_order",
       "sizes": [
         {
           "label": "8 x 10 in",
           "price": 45
         },
         {
-          "label": "11 x 14 in",
-          "price": 75
-        },
-        {
-          "label": "13 x 17 in",
-          "price": 105
+          "label": "12 x 16 in",
+          "price": 80
         }
       ]
     }
