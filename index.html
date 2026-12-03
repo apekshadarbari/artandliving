@@ -176,9 +176,14 @@
   </nav>
 
   <!-- HERO -->
-  <section class="hero" style="background-image: none;">
-    <div class="hero-bg" style="background-image: url('assets/20250921_photoshoot_apeksha_darbari-04.jpeg');"></div>
-    <div class="hero-overlay"></div>
+  <section class="hero hero-carousel">
+    <div class="hero-art" id="heroArt" aria-label="Paintings by Apeksha Darbari">
+      <img src="assets/hero/surge.jpg" alt="Surge, abstract acrylic painting" class="on">
+      <img src="assets/hero/seep.jpg" alt="Seep, abstract acrylic painting" loading="lazy">
+      <img src="assets/hero/eve.jpg" alt="Eve, abstract acrylic painting" loading="lazy">
+      <img src="assets/hero/beach.jpg" alt="Beach, abstract acrylic painting" loading="lazy">
+      <img src="assets/hero/gilded-blues.jpg" alt="Gilded Blues, abstract acrylic painting" loading="lazy">
+    </div>
     <div class="hero-text">
       <p class="hero-eyebrow">Vancouver · Abstract Artist · Therapeutic Arts</p>
       <h1 class="hero-title">
@@ -187,8 +192,7 @@
         <em>back to yourself</em>
       </h1>
       <p class="hero-tagline">
-        "You were not meant to run on fumes.<br>
-        Come, sit with me and let's tend to your cup."
+        This holiday season, give someone the gift of art.
       </p>
       <div class="hero-actions">
         <a href="pages/gallery.html" class="btn-primary">See My Art</a>
@@ -196,6 +200,22 @@
       </div>
     </div>
   </section>
+
+
+  <script>
+  (function(){
+    var imgs=[].slice.call(document.querySelectorAll('#heroArt img')),i=0,paused=false;
+    if(imgs.length<2)return;
+    var hero=document.querySelector('.hero-carousel');
+    hero.addEventListener('mouseenter',function(){paused=true});
+    hero.addEventListener('mouseleave',function(){paused=false});
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    setInterval(function(){
+      if(paused||document.hidden)return;
+      imgs[i].classList.remove('on');i=(i+1)%imgs.length;imgs[i].classList.add('on');
+    },6000);
+  })();
+  </script>
 
   <!-- HOLIDAY OFFER STRIP -->
   <section class="holiday-strip">

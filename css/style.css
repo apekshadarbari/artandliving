@@ -943,3 +943,18 @@ section[style*="var(--slate)"] .section-eyebrow {
 .fade-up:nth-child(2) { transition-delay: 0.1s; }
 .fade-up:nth-child(3) { transition-delay: 0.2s; }
 .fade-up:nth-child(4) { transition-delay: 0.3s; }
+
+
+/* Hero painting carousel: whole painting visible, calm backdrop */
+.hero-carousel { background: radial-gradient(ellipse at 70% 50%, #4a4f66 0%, var(--midnight) 70%); }
+.hero-carousel .hero-art { position: absolute; top: 14vh; bottom: 8vh; right: 5vw; width: 46vw; display: flex; align-items: center; justify-content: center; }
+.hero-carousel .hero-art img { position: absolute; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; opacity: 0; transition: opacity 1.6s ease; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.hero-carousel .hero-art img.on { opacity: 1; }
+@media (max-width: 900px) {
+  .hero-carousel { flex-direction: column; justify-content: flex-start; }
+  .hero-carousel .hero-art { position: relative; top: auto; bottom: auto; right: auto; width: 100%; height: 42vh; margin-top: 5.5rem; padding: 0 1.5rem; order: 0; }
+  .hero-carousel .hero-text { padding: 2rem 1.5rem 4rem; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-carousel .hero-art img { transition: none; } }
+.hero-carousel .btn-primary { background: var(--clay); color: #fff; }
+.hero-carousel .btn-primary:hover { background: #d4694d; }
