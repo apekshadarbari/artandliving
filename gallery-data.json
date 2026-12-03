@@ -77,6 +77,7 @@
     },
     {
       "id": "flow",
+      "hidden": true,
       "filename": "Flow.jpg",
       "title": "Flow",
       "medium": "Acrylic on canvas",

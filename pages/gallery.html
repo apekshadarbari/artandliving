@@ -796,7 +796,7 @@
     // ── Load manifest ──
     fetch(DATA_URL, { cache: 'no-cache' })
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(data => { items = flatten(data); render(false); })
+      .then(data => { items = flatten(data).filter(it => !it.hidden); render(false); })
       .catch(() => {
         notice.style.display = 'block';
         notice.innerHTML = 'Could not load <code>gallery-data.json</code>. ' +
