@@ -25,3 +25,7 @@
 # SHOP LIVE (Nov 17 2026): the old shop page now sends visitors to the Squarespace shop.
 /pages/shop        https://shop.apekshadarbari.com  301
 /pages/shop.html   https://shop.apekshadarbari.com  301
+
+# Visitors typing /shop on the main site land on the shop.
+/shop        https://shop.apekshadarbari.com  301
+/shop/*      https://shop.apekshadarbari.com  301
