@@ -13,7 +13,7 @@
       "orientation": "portrait",
       "price": "$550 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/apparent"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/apparent"
     },
     {
       "id": "beach",
@@ -28,7 +28,7 @@
       "orientation": "portrait",
       "price": "$690 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/beach"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/beach"
     },
     {
       "id": "blackhole",
@@ -43,7 +43,7 @@
       "orientation": "landscape",
       "price": "$390 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/blackhole"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/blackhole"
     },
     {
       "id": "defiance",
@@ -58,7 +58,7 @@
       "orientation": "landscape",
       "price": "$330 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/defiance"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/defiance"
     },
     {
       "id": "eve",
@@ -73,7 +73,7 @@
       "orientation": "square",
       "price": "$480 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/eve"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/eve"
     },
     {
       "id": "flow",
@@ -88,7 +88,7 @@
       "orientation": "tall",
       "price": "$380 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/flow"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/flow"
     },
     {
       "id": "flux",
@@ -103,7 +103,7 @@
       "orientation": "tall",
       "price": "$460 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/flux"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/flux"
     },
     {
       "id": "gilded-blues",
@@ -118,7 +118,7 @@
       "orientation": "portrait",
       "price": "$820 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/gilded-blues"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/gilded-blues"
     },
     {
       "id": "homesick",
@@ -133,7 +133,7 @@
       "orientation": "portrait",
       "price": "$820 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/homesick"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/homesick"
     },
     {
       "id": "phoenix",
@@ -162,7 +162,7 @@
       "orientation": "tall",
       "price": "$550 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/pinkurple-1"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/pinkurple-1"
     },
     {
       "id": "pinkurple-2",
@@ -177,7 +177,7 @@
       "orientation": "tall",
       "price": "$550 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/pinkurple-2"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/pinkurple-2"
     },
     {
       "id": "profane",
@@ -192,7 +192,7 @@
       "orientation": "tall",
       "price": "$750 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/profane"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/profane"
     },
     {
       "id": "radiant-ferocity",
@@ -207,7 +207,7 @@
       "orientation": "tall",
       "price": "$460 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/radiant-ferocity"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/radiant-ferocity"
     },
     {
       "id": "ripples",
@@ -222,7 +222,7 @@
       "orientation": "portrait",
       "price": "$390 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/ripples"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/ripples"
     },
     {
       "id": "scandal",
@@ -251,7 +251,7 @@
       "orientation": "landscape",
       "price": "$330 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/seep"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/seep"
     },
     {
       "id": "silent-supernova",
@@ -266,7 +266,7 @@
       "orientation": "landscape",
       "price": "$820 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/silent-supernova"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/silent-supernova"
     },
     {
       "id": "smoke-and-stone",
@@ -281,7 +281,7 @@
       "orientation": "square",
       "price": "$330 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/smoke-and-stone"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/smoke-and-stone"
     },
     {
       "id": "splunk",
@@ -296,7 +296,7 @@
       "orientation": "portrait",
       "price": "$330 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/splunk"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/splunk"
     },
     {
       "id": "surge",
@@ -311,7 +311,7 @@
       "orientation": "tall",
       "price": "$350 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/surge"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/surge"
     },
     {
       "id": "tender",
@@ -326,7 +326,7 @@
       "orientation": "tall",
       "price": "$600 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/tender"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/tender"
     },
     {
       "id": "the-eye",
@@ -341,7 +341,7 @@
       "orientation": "landscape",
       "price": "$980 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/the-eye"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/the-eye"
     },
     {
       "id": "winter",
@@ -356,7 +356,7 @@
       "orientation": "landscape",
       "price": "$680 CAD",
       "status": "for_sale",
-      "shopUrl": "https://shop.apekshadarbari.com/shop/p/winter"
+      "shopUrl": "https://shop.apekshadarbari.com/art-shop/p/winter"
     }
   ],
   "prints": [
