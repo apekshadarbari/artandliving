@@ -87,6 +87,44 @@
     }
     .about-text .btn-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.5rem; }
   </style>
+  <style>
+    /* HOLIDAY 2026 */
+    .holiday-strip { background: var(--midnight); color: var(--slate); text-align: center; padding: 1.4rem 1.5rem; }
+    .holiday-strip p { max-width: 900px; margin: 0 auto; font-size: 0.95rem; line-height: 1.7; letter-spacing: 0.02em; }
+    .holiday-strip strong { color: var(--yellow); font-weight: 600; }
+    .holiday-pieces { background: var(--white); padding: var(--section-pad); }
+    .holiday-pieces .container { text-align: center; }
+    .holiday-pieces .section-body { margin-left: auto; margin-right: auto; }
+    .piece-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.5rem; margin-top: 3rem; text-align: left; }
+    .piece-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+    .piece-img { background: var(--slate); aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .piece-img img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.4s ease; }
+    .piece-card:hover .piece-img img { transform: scale(1.03); }
+    .piece-name { font-family: var(--font-display); font-size: 1.35rem; color: var(--midnight); margin-top: 1rem; }
+    .piece-meta { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-top: 0.2rem; }
+    .piece-line { font-family: var(--font-display); font-style: italic; font-size: 0.98rem; color: var(--text-muted); line-height: 1.6; margin-top: 0.6rem; flex-grow: 1; }
+    .piece-price { font-size: 1rem; font-weight: 600; color: var(--teal); margin-top: 0.7rem; }
+    .piece-more { background: var(--slate); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; aspect-ratio: 4 / 5; gap: 1.2rem; }
+    .piece-more p { font-family: var(--font-display); font-size: 1.25rem; color: var(--midnight); line-height: 1.5; }
+    .holiday-btns { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 3rem; }
+    .holiday-info { background: var(--slate); padding: var(--section-pad); }
+    .holiday-info-grid { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; }
+    .local-card { background: var(--white); padding: 2.5rem; border-left: 3px solid var(--clay); }
+    .local-card h3 { font-family: var(--font-display); font-size: 1.6rem; color: var(--midnight); margin-bottom: 1rem; }
+    .local-card p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1rem; }
+    .local-card p:last-child { margin-bottom: 0; }
+    .faq h3 { font-family: var(--font-display); font-size: 1.6rem; color: var(--midnight); margin-bottom: 1rem; }
+    .faq details { border-top: 1px solid var(--slate-dark); padding: 1rem 0; }
+    .faq details:last-of-type { border-bottom: 1px solid var(--slate-dark); }
+    .faq summary { cursor: pointer; font-weight: 600; color: var(--midnight); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--clay); font-size: 1.3rem; line-height: 1; }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq details p { color: var(--text-muted); line-height: 1.8; margin-top: 0.8rem; }
+    .faq details a { color: var(--teal); }
+    @media (max-width: 960px) { .piece-grid { grid-template-columns: repeat(2, 1fr); } .holiday-info-grid { grid-template-columns: 1fr; gap: 3rem; } }
+    @media (max-width: 520px) { .piece-grid { gap: 1.8rem 1rem; } .local-card { padding: 1.8rem; } }
+  </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-0LM9XW9N6Y"></script>
   <script>
@@ -142,38 +180,131 @@
     <div class="hero-bg" style="background-image: url('assets/20250921_photoshoot_apeksha_darbari-04.jpeg');"></div>
     <div class="hero-overlay"></div>
     <div class="hero-text">
-      <p class="hero-eyebrow">Vancouver · Abstract Artist · Therapeutic Arts</p>
+      <p class="hero-eyebrow">Vancouver · Abstract Artist · Holiday 2026</p>
       <h1 class="hero-title">
-        Art that<br>
-        brings you<br>
-        <em>back to yourself</em>
+        Original art,<br>
+        ready for the<br>
+        <em>people you love</em>
       </h1>
       <p class="hero-tagline">
-        "You were not meant to run on fumes.<br>
-        Come, sit with me and let's tend to your cup."
+        Abstract paintings, archival prints and pieces made with my art, shipped across Canada. Order by December 10 for holiday delivery.
       </p>
       <div class="hero-actions">
-        <a href="pages/gallery.html" class="btn-primary">See My Art</a>
+        <a href="https://shop.apekshadarbari.com/shop/originals" class="btn-primary">Shop originals</a>
+        <a href="https://shop.apekshadarbari.com/shop" class="btn-secondary">Shop prints and gifts</a>
       </div>
     </div>
   </section>
 
-  <!-- THREE PATHS: quick self-select doorways, sits directly under the hero so it's visible
-       within a beat of landing. Labels are placeholders — final copy to follow separately. -->
-  <section class="path-fork">
-    <div class="path-fork-inner">
-      <a href="pages/gallery.html" class="path-card">
-        <span>See the Art</span>
-        <span class="path-card-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-      <a href="pages/workshops.html" class="path-card">
-        <span>Book a Session</span>
-        <span class="path-card-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-      <a href="pages/about.html" class="path-card">
-        <span>About Apeksha</span>
-        <span class="path-card-arrow" aria-hidden="true">&rarr;</span>
-      </a>
+  <!-- HOLIDAY OFFER STRIP -->
+  <section class="holiday-strip">
+    <p>
+      <strong>Holiday offer:</strong> 10% off prints and gifts on orders over $100, through December.
+      Free shipping across Canada on originals and on any order over $150.
+      Order by <strong>December 10</strong> for holiday delivery. Orders ship within 2 business days.
+    </p>
+  </section>
+
+  <!-- HOLIDAY FEATURED ORIGINALS -->
+  <section class="holiday-pieces" id="holiday-originals">
+    <div class="container">
+      <span class="section-eyebrow">Original paintings</span>
+      <h2 class="section-title">Ready to <em>come home</em></h2>
+      <p class="section-body">Every original is varnished and arrives with a certificate of authenticity.</p>
+      <div class="piece-grid">
+        <a href="https://shop.apekshadarbari.com/shop/p/tender" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/tender.jpg" alt="Tender, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Tender</h3>
+          <p class="piece-meta">Original · 10 x 20 in</p>
+          <p class="piece-line">A soft touch. A soothing hug.</p>
+          <p class="piece-price">$600 CAD</p>
+        </a>
+        <a href="https://shop.apekshadarbari.com/shop/p/profane" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/profane.jpg" alt="Profane, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Profane</h3>
+          <p class="piece-meta">Original · 12 x 24 in</p>
+          <p class="piece-line">You call my sacred rage blasphemy, thinking the gods are on your side.</p>
+          <p class="piece-price">$750 CAD</p>
+        </a>
+        <a href="https://shop.apekshadarbari.com/shop/p/eve" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/eve.jpg" alt="Eve, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Eve</h3>
+          <p class="piece-meta">Original · 14 x 14 in</p>
+          <p class="piece-line">A beginning, a birth, an idea. Like the first signs of life.</p>
+          <p class="piece-price">$480 CAD</p>
+        </a>
+        <a href="https://shop.apekshadarbari.com/shop/p/blackhole" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/blackhole.jpg" alt="Blackhole, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Blackhole</h3>
+          <p class="piece-meta">Original · 11 x 14 in</p>
+          <p class="piece-line">Some depths are alluring even when there's nothing to catch you.</p>
+          <p class="piece-price">$390 CAD</p>
+        </a>
+        <a href="https://shop.apekshadarbari.com/shop/p/apparent" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/apparent.jpg" alt="Apparent, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Apparent</h3>
+          <p class="piece-meta">Original · 12 x 16 in</p>
+          <p class="piece-line">What do you see?</p>
+          <p class="piece-price">$550 CAD</p>
+        </a>
+        <a href="https://shop.apekshadarbari.com/shop/p/splunk" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/splunk.jpg" alt="Splunk, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Splunk</h3>
+          <p class="piece-meta">Original · 11 x 14 in</p>
+          <p class="piece-line">Because that is what this sounds like in my head.</p>
+          <p class="piece-price">$330 CAD</p>
+        </a>
+        <a href="https://shop.apekshadarbari.com/shop/p/ripples" class="piece-card fade-up">
+          <div class="piece-img"><img src="assets/holiday/ripples.jpg" alt="Ripples, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
+          <h3 class="piece-name">Ripples</h3>
+          <p class="piece-meta">Original · 12 x 16 in</p>
+          <p class="piece-line">Dreamy waves. Dancing water. Ripples of energy.</p>
+          <p class="piece-price">$390 CAD</p>
+        </a>
+        <div class="piece-more fade-up">
+          <p>See every original in the shop.</p>
+          <a href="https://shop.apekshadarbari.com/shop/originals" class="btn-primary">See all originals</a>
+        </div>
+      </div>
+      <div class="holiday-btns">
+        <a href="https://shop.apekshadarbari.com/shop/fine-art-prints" class="btn-secondary">Shop fine art prints</a>
+        <a href="https://shop.apekshadarbari.com/shop" class="btn-secondary">Shop prints and gifts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCAL PICKUP + FAQ -->
+  <section class="holiday-info" id="holiday-info">
+    <div class="holiday-info-grid">
+      <div class="local-card fade-up">
+        <h3>Local to Metro Vancouver?</h3>
+        <p>You have the option to skip the shipping.</p>
+        <p>Choose &ldquo;Local Pickup/Delivery&rdquo; at checkout and pick up your order in Vancouver for free, or have it picked up by an Uber or Lyft courier. You handle the courier fee directly.</p>
+        <p>Send me a note once your order is placed and we can set up the handoff.</p>
+      </div>
+      <div class="faq fade-up">
+        <h3>Good to know</h3>
+        <details>
+          <summary>Do originals come with anything?</summary>
+          <p>Yes. Every original is varnished and comes with a certificate of authenticity.</p>
+        </details>
+        <details>
+          <summary>How fast will it arrive?</summary>
+          <p>Orders ship within 2 business days, and delivery time after that is up to the carrier. Order by December 10 for the best chance of arriving before the holidays. Outside BC, the later you order, the tighter it gets. Things made to order with my art on them take longer to make, so they may arrive after the holidays.</p>
+        </details>
+        <details>
+          <summary>What does shipping cost?</summary>
+          <p>Shipping is free in Canada on originals and on any order over $150. Fine art prints under $150 ship tracked for $18, and made to order items are a flat $15.</p>
+        </details>
+        <details>
+          <summary>Do you ship outside Canada?</summary>
+          <p>Canada only for now. Worldwide shipping is coming soon.</p>
+        </details>
+        <details>
+          <summary>What if something is not right?</summary>
+          <p>Write to me and we will work it out together. Original paintings are one of a kind, so they are final sale. Read the full <a href="pages/refunds.html">refund policy</a>.</p>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -286,10 +417,10 @@
 
   <!-- EMAIL STRIP -->
   <section class="email-strip" style="background: var(--slate);">
-    <span class="section-eyebrow">Join the circle</span>
-    <h2 class="section-title">Stay in <em>the conversation</em></h2>
-    <p>Letters from the studio on creativity, neurodivergence, what women carry, and what we're building together.</p>
-    <a href="https://apekshadarbari.myflodesk.com/dmn24att1h" target="_blank" class="btn-primary">Join the circle</a>
+    <span class="section-eyebrow">Stay close</span>
+    <h2 class="section-title">New artworks and <em>holiday offers</em></h2>
+    <p>Be the first to hear about new paintings, and the occasional letter from the studio.</p>
+    <a href="https://apekshadarbari.myflodesk.com/vcpbvahwo6" target="_blank" rel="noopener" class="btn-primary">Keep me posted</a>
   </section>
 
   <!-- FOOTER -->
