@@ -177,13 +177,13 @@
 
   <!-- HERO -->
   <section class="hero hero-carousel">
-    <div class="hero-art" id="heroArt" aria-label="Paintings by Apeksha Darbari">
-      <img src="assets/hero/surge.jpg" alt="Surge, abstract acrylic painting" class="on">
-      <img src="assets/hero/seep.jpg" alt="Seep, abstract acrylic painting" loading="lazy">
-      <img src="assets/hero/eve.jpg" alt="Eve, abstract acrylic painting" loading="lazy">
-      <img src="assets/hero/beach.jpg" alt="Beach, abstract acrylic painting" loading="lazy">
-      <img src="assets/hero/gilded-blues.jpg" alt="Gilded Blues, abstract acrylic painting" loading="lazy">
+    <div class="hero-slides" id="heroArt" role="img" aria-label="Paintings by Apeksha Darbari">
+      <div class="hero-slide on" style="background-image:url('assets/hero/surge.jpg');background-position:50% 50%"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero/seep.jpg');background-position:50% 50%"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero/eve.jpg');background-position:50% 55%"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero/silent-supernova.jpg');background-position:50% 50%"></div>
     </div>
+    <div class="hero-overlay"></div>
     <div class="hero-text">
       <p class="hero-eyebrow">Vancouver · Abstract Artist · Therapeutic Arts</p>
       <h1 class="hero-title">
@@ -204,7 +204,7 @@
 
   <script>
   (function(){
-    var imgs=[].slice.call(document.querySelectorAll('#heroArt img')),i=0,paused=false;
+    var imgs=[].slice.call(document.querySelectorAll('#heroArt .hero-slide')),i=0,paused=false;
     if(imgs.length<2)return;
     var hero=document.querySelector('.hero-carousel');
     hero.addEventListener('mouseenter',function(){paused=true});
