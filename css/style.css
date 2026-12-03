@@ -957,3 +957,12 @@ section[style*="var(--slate)"] .section-eyebrow {
 @media (prefers-reduced-motion: reduce) { .hero-carousel .hero-slide { transition: none; } .hero-carousel .hero-slide.on { animation: none; } }
 .hero-carousel .hero-eyebrow { color: #f6b8a3; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
 .hero-carousel .hero-title, .hero-carousel .hero-tagline { text-shadow: 0 2px 14px rgba(0,0,0,.35); }
+
+/* Tall paintings: whole painting shown over a soft blurred copy of itself */
+.hero-carousel .hero-slide.portrait { background: var(--midnight); overflow: hidden; }
+.hero-carousel .hero-slide.portrait::before { content: ''; position: absolute; inset: -40px; background-image: var(--bg); background-size: cover; background-position: center; filter: blur(34px) brightness(.5); }
+.hero-carousel .hero-slide.portrait img { position: absolute; right: 8vw; top: 13vh; bottom: 7vh; height: 80vh; max-height: calc(100% - 20vh); width: auto; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+@media (max-width: 900px) {
+  .hero-carousel .hero-slide.portrait img { display: none; }
+  .hero-carousel .hero-slide.portrait::before { inset: 0; filter: none; background-position: center; }
+}
