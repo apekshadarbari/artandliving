@@ -47,6 +47,10 @@
     .ex-center img{display:block;width:100%;height:auto;box-shadow:0 18px 36px rgba(20,22,30,0.35)}
     .ex-center .feature img{box-shadow:0 28px 56px rgba(20,22,30,0.5)}
     @media(max-width:720px){.ex-center{display:flex;flex-direction:column}.ex-center .col{display:contents}.ex-center .feature{order:-1}}
+    .ex-pair{max-width:1060px;margin:0 auto 7rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+    .ex-pair .ex-event{margin:0;max-width:none}
+    .ex-pair .ex-grid,.ex-pair .ex-grid.duo,.ex-pair .ex-grid.single{columns:1;max-width:none}
+    @media(max-width:720px){.ex-pair{grid-template-columns:1fr;gap:6rem}}
     .ex-credit{text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1.5rem}
     .ex-band{background:var(--slate)}
     .ex-close{max-width:620px;margin:0 auto;text-align:center;padding:2rem 2rem 8rem}
@@ -91,7 +95,7 @@
       <div><div class="d">Nov 18</div><div class="n">ALIVE</div><div class="r">Housing Central 2026</div></div>
       <div><div class="d">Oct 8</div><div class="n">Concrete &amp; Canvas</div><div class="r">Featured artist, Founding Edition Gala</div></div>
       <div><div class="d">Sept 11–21</div><div class="n">Colour – Grey</div><div class="r">Slice of Life Gallery Collective Show, feature artist</div></div>
-      <div><div class="d">Aug 29</div><div class="n">Bard on the Beach</div><div class="r">Athena Collective Marketplace</div></div>
+      <div><div class="d">Aug 29</div><div class="n">Athena Collective &times; Bard on the Beach</div><div class="r">Summer Marketplace with local women entrepreneurs</div></div>
     </div>
     <div class="ex-event">
       <div class="ex-head"><span class="section-eyebrow">Featured artist · Founding Edition Gala</span><h2 class="ex-title">Concrete &amp; Canvas</h2><p class="ex-meta">October 8, 2026 · CO-FUNCTION, Vancouver</p><p class="ex-note">The first Concrete &amp; Canvas brought Vancouver’s design, construction and arts communities into one room. My paintings hung together on a lit wall, and I spent the evening talking with whoever stopped to look about how each one came to be.</p></div>
@@ -128,6 +132,7 @@
         </div>
       </div>
     </div>
+    <div class="ex-pair">
     <div class="ex-event">
       <div class="ex-head"><span class="section-eyebrow">Slice of Life Gallery Collective Show</span><h2 class="ex-title">Colour – Grey</h2><p class="ex-meta">September 11–21, 2026 · Slice, Vancouver</p><p class="ex-note">I was a feature artist and showed Homesick: “A longing for a home you know must exist because you know what it feels like. You’ve just never felt it.”</p></div>
       <div class="ex-grid single">
@@ -135,11 +140,12 @@
       </div>
     </div>
     <div class="ex-event">
-      <div class="ex-head"><span class="section-eyebrow">Athena Collective Marketplace</span><h2 class="ex-title">Bard on the Beach</h2><p class="ex-meta">August 29, 2026 · Vanier Park, Vancouver</p><p class="ex-note">A one day outdoor marketplace around the Bard on the Beach performances. Originals on easels, signed framed prints, bookmarks and cards, and a lot of conversations before curtain.</p></div>
+      <div class="ex-head"><span class="section-eyebrow">Summer Marketplace · With local women entrepreneurs</span><h2 class="ex-title">Athena Collective &times; Bard on the Beach</h2><p class="ex-meta">August 29, 2026 · Vanier Park, Vancouver</p><p class="ex-note">A one day outdoor summer marketplace around the Bard on the Beach performances, shared with other local women entrepreneurs. Originals on easels, signed framed prints, bookmarks and cards.</p></div>
       <div class="ex-grid duo">
         <figure><img src="../assets/exhibitions/bard-on-the-beach.jpg" alt="Apeksha Darbari at her table at Bard on the Beach" loading="lazy" /></figure>
         <figure><img src="../assets/exhibitions/bard-on-the-beach-2.jpg" alt="The Art &amp; Living table at Bard on the Beach, with originals, prints, bookmarks and cards" loading="lazy" /></figure>
       </div>
+    </div>
     </div>
   </section>
 
