@@ -23,14 +23,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@300;400;600&family=Kalam:wght@400;700&display=swap" />
   <style>
-    .ex-intro{max-width:1100px;text-wrap:balance;font-family:var(--font-display);font-style:italic;font-size:clamp(0.95rem,1.5vw,1.1rem);color:rgba(242,224,215,0.72);line-height:1.9;margin-top:1.75rem}
+    .page-hero.gallery-hero{background:var(--teal);background-image:none}
+    .page-hero.gallery-hero .section-eyebrow{color:var(--yellow)}
+    .page-hero.gallery-hero .section-title em{color:var(--yellow)}
+    .ex-intro{max-width:1080px;text-wrap:balance;font-family:var(--font-display);font-style:italic;font-size:clamp(1rem,1.7vw,1.25rem);color:var(--slate);line-height:1.9;margin-top:1.75rem}
     .ex-strip{max-width:1060px;margin:0 auto 6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;border-top:1px solid rgba(53,57,76,0.2);border-bottom:1px solid rgba(53,57,76,0.2);padding:2rem 0}
     .ex-strip div{text-align:center;padding:0 0.5rem}
     .ex-strip .d{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--clay)}
     .ex-strip .n{font-family:var(--font-display);font-size:1.25rem;color:var(--midnight);margin:0.4rem 0 0.25rem}
     .ex-strip .r{font-size:0.82rem;color:var(--text-muted);line-height:1.5}
     @media(max-width:720px){.ex-strip{grid-template-columns:repeat(2,1fr)}}
-    .ex-wrap{padding:6rem 2rem 4rem;background:var(--slate)}
+    .ex-wrap{padding:6rem 2rem 3rem;background:var(--slate)}
     .ex-event{max-width:1060px;margin:0 auto 7rem}
     .ex-head{text-align:center;margin-bottom:3rem}
     .ex-title{font-family:var(--font-display);font-weight:400;font-size:clamp(2rem,4vw,3rem);color:var(--midnight);margin:0.5rem 0 0.4rem}
@@ -58,10 +61,11 @@
     .ex-trio .l{font-family:var(--font-display);font-style:italic;color:var(--text-muted);line-height:1.6;font-size:0.98rem}
     @media(max-width:720px){.ex-trio{grid-template-columns:1fr;gap:3.5rem}}
     .ex-credit a{color:var(--clay);text-decoration:underline;text-underline-offset:3px}
+    .ex-wrap .ex-event:last-child{margin-bottom:0}
     .ex-credit{text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1.5rem}
     .ex-band{background:var(--slate)}
-    .ex-close{max-width:620px;margin:0 auto;text-align:center;padding:2rem 2rem 8rem}
-    .ex-close p{font-family:var(--font-display);font-style:italic;font-size:1.3rem;color:var(--midnight);line-height:1.8}
+    .ex-close{max-width:860px;margin:0 auto;text-align:center;padding:0 2rem 7rem}
+    .ex-close p{font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,2.6vw,2rem);color:var(--teal);line-height:1.6}
     .ex-close a{color:var(--clay);text-decoration:underline;text-underline-offset:4px}
   </style>
 </head>
@@ -88,11 +92,10 @@
   <div class="page-hero gallery-hero">
     <div class="page-hero-inner">
       <span class="section-eyebrow">Seen in Person</span>
-      <h1 class="section-title" style="font-size: clamp(2.75rem, 6vw, 5rem);">
+      <h1 class="section-title" style="font-size: clamp(3.4rem, 9vw, 7rem); line-height:1.05;">
         Events <em>&amp; Exhibitions</em>
       </h1>
-      <p class="ex-intro">I painted for the first time about two years ago. After repeated burnout and a late ADHD diagnosis, it is how I started coming back to my body. I painted relentlessly the first year and poured my heart, and so much more, out and onto the canvas.</p>
-      <p class="ex-intro" style="margin-top:1.25rem">This year that work left the studio and met the world. These are some of the events and exhibitions I am grateful to have been a part of in the last few months.</p>
+      <p class="ex-intro">I painted for the first time about two years ago. After repeated burnout and a late ADHD diagnosis, it is how I started coming back to my body. I painted relentlessly the first year and poured my heart, and so much more, out and onto the canvas. This year that work left the studio and met the world. These are some of the events and exhibitions I am grateful to have been a part of in the last few months.</p>
     </div>
   </div>
 
@@ -151,7 +154,7 @@
         </figure>
         <figure>
           <img src="../assets/originals/Scandal.jpg" alt="Scandal, an abstract painting by Apeksha Darbari, shown at the Slice show 19+ Mature Content" loading="lazy" />
-          <figcaption><span class="t">19+ Mature Content</span><span class="dt">September 25 – October 5</span><span class="p">Scandal</span><span class="l">&ldquo;No? You don’t think so? Tell me more.&rdquo;</span></figcaption>
+          <figcaption><span class="t">19+ Mature Content</span><span class="dt">September 25 – October 5</span><span class="p">Scandal</span><span class="l">&ldquo;When the cracks begin to show&rdquo;</span></figcaption>
         </figure>
       </div>
     </div>
