@@ -39,6 +39,17 @@
     .ex-dates .dd{font-family:var(--font-display);font-size:1.35rem;color:var(--midnight)}
     .ex-dates .ds{font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--clay);margin-top:0.4rem;font-weight:600}
     @media(max-width:720px){.ex-dates{grid-template-columns:1fr;gap:0.75rem;max-width:320px}}
+    .ex-pair{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;max-width:1000px;margin:0 auto 5rem;align-items:stretch}
+    .ex-pair .ex-event{margin:0;max-width:none}
+    .ex-pair .ex-note{font-size:0.95rem}
+    .ex-pair .ex-dates{grid-template-columns:1fr;max-width:340px;gap:0.7rem}
+    .ex-pair .ex-dates>div{padding:0.8rem 0.75rem}
+    .ex-pair .ex-dates .dd{font-size:1.2rem}
+    .ex-event.market{border:2px solid var(--clay);background:rgba(255,255,255,0.4);padding:2.25rem 1.75rem;position:relative}
+    .ex-event.market::before{content:'Coming up';position:absolute;top:-0.75rem;left:50%;transform:translateX(-50%);background:var(--clay);color:#fff;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;padding:0.3rem 1rem}
+    .ex-event.market .ex-title{color:var(--clay)}
+    .ex-pair .ex-grid.single{max-width:100%}
+    @media(max-width:820px){.ex-pair{grid-template-columns:1fr;gap:3rem}}
     .ex-wrap{padding:4rem 1.5rem 4rem;background:var(--slate)}
     .ex-event{max-width:1000px;margin:0 auto 5rem}
     .ex-head{text-align:center;margin-bottom:2rem}
@@ -115,12 +126,13 @@
       <a href="#slice"><div class="d">Jul 24 – Oct 5</div><div class="n">Slice of Life Gallery</div><div class="r">Three collective shows</div><div class="go" aria-hidden="true">&darr;</div></a>
       <a href="#athena"><div class="d">Aug 29</div><div class="n">Athena Collective &times; Bard on the Beach</div><div class="r">Summer Marketplace with local women entrepreneurs</div><div class="go" aria-hidden="true">&darr;</div></a>
     </div>
-    <div class="ex-event" id="new-west">
-      <div class="ex-head"><span class="section-eyebrow">Coming Up · Holiday Markets</span><h2 class="ex-title">New West Craft</h2><p class="ex-meta">River Market, New Westminster</p><p class="ex-note">Come and find me at the Arts New West holiday markets. Originals, prints, ornaments, cards and gift bags, all made by hand in my little home studio.</p></div>
+    <div class="ex-pair">
+    <div class="ex-event market" id="new-west">
+      <div class="ex-head"><span class="section-eyebrow">Holiday Markets</span><h2 class="ex-title">New West Craft</h2><p class="ex-meta">River Market, New Westminster</p><p class="ex-note">Come and find me at the Arts New West holiday markets. Originals, prints, ornaments, cards and gift bags, all made by hand in my little home studio.</p></div>
       <div class="ex-dates">
         <div><div class="dd">December 5</div><div class="ds">Saturday · 11am – 4pm</div></div>
         <div><div class="dd">December 12</div><div class="ds">To be confirmed</div></div>
-        <div><div class="dd">December 20</div><div class="ds">Sunday</div></div>
+        <div><div class="dd">December 20</div><div class="ds">Sunday · 11am – 4pm</div></div>
       </div>
     </div>
     <div class="ex-event" id="winter">
@@ -128,6 +140,7 @@
       <div class="ex-grid single">
         <figure><img src="../assets/originals/Winter.jpg" alt="Winter, an abstract acrylic pour painting by Apeksha Darbari, in the Winter Solstice Exhibition" loading="lazy" /></figure>
       </div>
+    </div>
     </div>
     <div class="ex-event" id="concrete">
       <div class="ex-head"><span class="section-eyebrow">Featured artist · Founding Edition Gala</span><h2 class="ex-title">Concrete &amp; Canvas</h2><p class="ex-meta">October 8, 2026 · CO-FUNCTION, Vancouver</p><p class="ex-note">A beautiful evening in a room filled with amazing artists and their beautiful art. My Noir collection looked stunning on a lit wall. I spent the evening talking with so many lovely people about how each one came to be.</p></div>
