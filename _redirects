@@ -29,3 +29,4 @@
 # Visitors typing /shop on the main site land on the shop.
 /shop        https://shop.apekshadarbari.com  301
 /shop/*      https://shop.apekshadarbari.com  301
+/pages/exhibitions.html /pages/exhibitions 301!
