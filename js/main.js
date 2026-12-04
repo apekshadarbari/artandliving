@@ -27,9 +27,9 @@ if (SHOP_LIVE) {
 
 // Nav scroll behaviour
 const nav = document.querySelector('nav');
-window.addEventListener('scroll', () => {
-  nav?.classList.toggle('scrolled', window.scrollY > 60);
-});
+const updateNav = () => nav?.classList.toggle('scrolled', window.scrollY > 40);
+window.addEventListener('scroll', updateNav, { passive: true });
+updateNav();
 
 // Mobile hamburger
 const hamburger = document.querySelector('.hamburger');

@@ -64,14 +64,15 @@ nav:not(.gallery-pagination) {
   padding: 1.5rem 3rem;
   background: transparent;
   border-bottom: none;
-  transition: padding 0.3s ease, background 0.3s ease;
+  transition: padding 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
 }
 
 nav.scrolled {
-  padding: 1rem 3rem;
-  background: rgba(53, 57, 76, 0.88);
-  backdrop-filter: blur(12px);
+  padding: 0.7rem 3rem;
+  background: var(--midnight);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.18);
 }
+nav.scrolled .nav-logo img { width: 170px; }
 
 /* backdrop-filter on nav.scrolled (above) turns <nav> into a containing block for any
    position:fixed descendant, so the full-viewport mobile menu overlay (.nav-links.open,
@@ -905,6 +906,8 @@ section[style*="var(--slate)"] .section-eyebrow {
 @media (max-width: 640px) {
   :root { --section-pad: 3.25rem 1.25rem; }
   nav:not(.gallery-pagination) { padding: 1rem 1.5rem; }
+  nav.scrolled:not(.gallery-pagination) { padding: 0.65rem 1.5rem; }
+  nav.scrolled .nav-logo img { width: 150px; }
   .nav-links { display: none; }
   .hamburger { display: flex; }
   .nav-links.open {
