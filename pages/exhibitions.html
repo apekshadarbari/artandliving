@@ -24,16 +24,21 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@300;400;600&family=Kalam:wght@400;700&display=swap" />
   <style>
     .ex-intro{max-width:1080px;text-wrap:balance;font-family:var(--font-display);font-style:italic;font-size:clamp(0.95rem,1.5vw,1.1rem);color:rgba(242,224,215,0.72);line-height:1.9;margin-top:1.75rem}
-    .ex-strip{max-width:1060px;margin:0 auto 6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;border-top:1px solid rgba(53,57,76,0.2);border-bottom:1px solid rgba(53,57,76,0.2);padding:2rem 0}
+    .ex-strip{max-width:1060px;margin:0 auto 6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 1.5rem;border-top:1px solid rgba(53,57,76,0.2);border-bottom:1px solid rgba(53,57,76,0.2);padding:2rem 0}
     .ex-strip div{text-align:center;padding:0 0.5rem}
     .ex-strip .d{font-size:0.85rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--clay);font-weight:600}
     .ex-strip .n{font-family:var(--font-display);font-size:1.75rem;line-height:1.25;color:var(--teal);margin:0.5rem 0 0.4rem}
     .ex-strip .r{font-size:1rem;color:var(--midnight);line-height:1.5}
     @media(max-width:720px){.ex-strip{grid-template-columns:repeat(2,1fr)}}
+    .ex-dates{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:900px;margin:0 auto}
+    .ex-dates>div{text-align:center;padding:2rem 1rem;border:1px solid rgba(53,57,76,0.2)}
+    .ex-dates .dd{font-family:var(--font-display);font-size:2rem;color:var(--midnight)}
+    .ex-dates .ds{font-size:0.78rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--clay);margin-top:0.4rem;font-weight:600}
+    @media(max-width:720px){.ex-dates{grid-template-columns:1fr}}
     .ex-wrap{padding:6rem 2rem 6rem;background:var(--slate)}
     .ex-event{max-width:1060px;margin:0 auto 7rem}
     .ex-head{text-align:center;margin-bottom:3rem}
-    .ex-title{font-family:var(--font-display);font-weight:400;font-size:clamp(2rem,4vw,3rem);color:var(--teal);margin:0.5rem 0 0.4rem}
+    .ex-title{font-family:var(--font-display);font-weight:400;font-size:clamp(2rem,4vw,3rem);color:var(--midnight);margin:0.5rem 0 0.4rem}
     .ex-meta{font-size:0.78rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);margin-top:0.4rem}
     .ex-note{font-family:var(--font-display);font-style:italic;color:var(--text-muted);margin:1.25rem auto 0;line-height:1.8;max-width:900px;font-size:1.15rem}
     .ex-grid{columns:3 280px;column-gap:1.5rem}
@@ -62,7 +67,8 @@
     .ex-credit{text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1.5rem}
     .ex-band{background:var(--slate)}
     .ex-close{max-width:860px;margin:0 auto;text-align:center;padding:0 2rem 7rem}
-    .ex-close p{font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,2.6vw,2rem);color:var(--midnight);line-height:1.6}
+    .ex-close p{font-family:var(--font-display);font-size:clamp(1.15rem,2vw,1.4rem);color:var(--midnight);line-height:1.7}
+    .ex-close em{font-style:italic}
     .ex-close a{color:var(--clay);text-decoration:underline;text-underline-offset:4px}
   </style>
 </head>
@@ -98,10 +104,26 @@
 
   <section class="ex-wrap">
     <div class="ex-strip">
+      <div><div class="d">Dec 5 · 12 · 20</div><div class="n">New West Craft</div><div class="r">Holiday markets at River Market</div></div>
+      <div><div class="d">December</div><div class="n">Winter Solstice Exhibition</div><div class="r">Arts New West, The Gallery at Queen’s Park</div></div>
       <div><div class="d">Nov 18</div><div class="n">ALIVE</div><div class="r">BC Housing Central Conference 2026</div></div>
       <div><div class="d">Oct 8</div><div class="n">Concrete &amp; Canvas</div><div class="r">Featured artist, Founding Edition Gala</div></div>
       <div><div class="d">Jul 24 – Oct 5</div><div class="n">Slice of Life Gallery</div><div class="r">Three collective shows</div></div>
       <div><div class="d">Aug 29</div><div class="n">Athena Collective &times; Bard on the Beach</div><div class="r">Summer Marketplace with local women entrepreneurs</div></div>
+    </div>
+    <div class="ex-event">
+      <div class="ex-head"><span class="section-eyebrow">Coming Up · Holiday Markets</span><h2 class="ex-title">New West Craft</h2><p class="ex-meta">River Market, New Westminster</p><p class="ex-note">Come and find me at the Arts New West holiday markets. Originals, prints, ornaments, cards and gift bags, all made by hand in my Vancouver studio.</p></div>
+      <div class="ex-dates">
+        <div><div class="dd">December 5</div><div class="ds">Saturday</div></div>
+        <div><div class="dd">December 12</div><div class="ds">To be confirmed</div></div>
+        <div><div class="dd">December 20</div><div class="ds">Sunday</div></div>
+      </div>
+    </div>
+    <div class="ex-event">
+      <div class="ex-head"><span class="section-eyebrow">On Now · Community Exhibition</span><h2 class="ex-title">Winter Solstice Exhibition</h2><p class="ex-meta">December 2026 · The Gallery at Queen’s Park, New Westminster</p><p class="ex-note">Arts New West’s 5th annual Winter Solstice Community Exhibition, a show about the longest night and the slow return of light. My painting Winter is hanging there now.</p></div>
+      <div class="ex-grid single">
+        <figure><img src="../assets/originals/Winter.jpg" alt="Winter, an abstract acrylic pour painting by Apeksha Darbari, in the Winter Solstice Exhibition" loading="lazy" /></figure>
+      </div>
     </div>
     <div class="ex-event">
       <div class="ex-head"><span class="section-eyebrow">Featured artist · Founding Edition Gala</span><h2 class="ex-title">Concrete &amp; Canvas</h2><p class="ex-meta">October 8, 2026 · CO-FUNCTION, Vancouver</p><p class="ex-note">A beautiful evening in a room filled with amazing artists and their beautiful art. My Noir collection looked stunning on a lit wall. I spent the evening talking with so many lovely people about how each one came to be.</p></div>
@@ -165,7 +187,7 @@
   </section>
 
   <div class="ex-band"><div class="ex-close">
-    <p>Putting together a show, a collection or a space that needs art? I would love to hear about it. <a href="../pages/contact.html">Say hi</a>.</p>
+    <p>Putting together a show, a collection or a space that needs art? I would love to hear about it. <a href="../pages/contact.html"><em>Say hi</em></a>.</p>
   </div></div>
 
   <footer>
