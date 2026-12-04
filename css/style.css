@@ -981,3 +981,6 @@ section[style*="var(--slate)"] .section-eyebrow {
   .licensing-inner { grid-template-columns: 1fr; gap: 2rem; }
   .licensing-img { order: -1; }
 }
+.licensing-img { margin: 0; max-width: 720px; justify-self: end; }
+.licensing-img figcaption { margin-top: 0.75rem; text-align: center; font-family: var(--font-display); font-style: italic; font-size: 0.9rem; color: rgba(242,224,215,0.65); }
+@media (max-width: 820px) { .licensing-img { justify-self: center; } }
