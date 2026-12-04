@@ -4,7 +4,6 @@
 # canonical" issue.
 
 /pages/workshops.html   /pages/workshops   301!
-/pages/gallery.html     /pages/gallery     301!
 /pages/studio.html      /pages/studio      301!
 /pages/about.html       /pages/about       301!
 /pages/poetry.html      /pages/poetry      301!
@@ -29,4 +28,12 @@
 # Visitors typing /shop on the main site land on the shop.
 /shop        https://shop.apekshadarbari.com  301
 /shop/*      https://shop.apekshadarbari.com  301
+
+# GALLERY RETIRED (Dec 2026): the shop replaces the gallery. Old links that were
+# shared anywhere land on the shop's originals.
+/pages/gallery.html   https://shop.apekshadarbari.com/art-shop/originals  301!
+/pages/gallery        https://shop.apekshadarbari.com/art-shop/originals  301!
+/gallery              https://shop.apekshadarbari.com/art-shop/originals  301!
+/gallery/*            https://shop.apekshadarbari.com/art-shop/originals  301!
+
 /pages/exhibitions.html /pages/exhibitions 301!

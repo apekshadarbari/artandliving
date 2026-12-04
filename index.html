@@ -122,6 +122,17 @@
     .faq details[open] summary::after { content: "\2212"; }
     .faq details p { color: var(--text-muted); line-height: 1.8; margin-top: 0.8rem; }
     .faq details a { color: var(--teal); }
+    .home-events { background: var(--white); padding: var(--section-pad); }
+    .home-events .container { text-align: center; }
+    .home-events .section-body { margin-left: auto; margin-right: auto; }
+    .ev-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.5rem; margin-top: 3rem; text-align: left; align-items: start; }
+    .ev-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; min-width: 0; }
+    .ev-img { background: var(--slate); aspect-ratio: 4 / 5; position: relative; width: 100%; overflow: hidden; }
+    .ev-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .ev-card:hover .ev-img img { transform: scale(1.03); }
+    .ev-name { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--midnight); margin-top: 1.1rem; line-height: 1.3; }
+    .ev-meta { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-top: 0.4rem; }
+    @media (max-width: 960px) { .ev-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 960px) { .piece-grid { grid-template-columns: repeat(2, 1fr); } .holiday-info-grid { grid-template-columns: 1fr; gap: 3rem; } }
     @media (max-width: 520px) { .piece-grid { gap: 1.8rem 1rem; } .local-card { padding: 1.8rem; } }
   </style>
@@ -161,14 +172,13 @@
       <img src="assets/branding/02_Logotype (with tagline)/apeksha-darbari_logotype-tagline_slate.svg" alt="Apeksha Darbari | Art & Living" />
     </a>
     <ul class="nav-links">
-      <li><a href="pages/gallery.html">Gallery</a></li>
-      <li><a href="pages/workshops.html">Workshops</a></li>
+      <li class="shop-link"><a href="https://shop.apekshadarbari.com">Shop</a></li>
       <li><a href="pages/about.html">The Artist</a></li>
-      <li class="studio-link"><a href="pages/studio.html">From the Studio</a></li>
-      <li class="shop-link" style="display:none"><a href="https://shop.apekshadarbari.com">Shop</a></li>
-      <li><a href="pages/poetry.html">Rhymes & Ramblings</a></li>
+      <li><a href="pages/exhibitions.html">Events &amp; Exhibitions</a></li>
+      <li><a href="pages/workshops.html">Workshops</a></li>
+      <li><a href="pages/poetry.html">Rhymes &amp; Ramblings</a></li>
       <li><a href="pages/contact.html">Say Hi</a></li>
-      <li><a href="pages/gallery.html" class="nav-cta">See My Art</a></li>
+      <li class="studio-link"><a href="pages/studio.html">From the Studio</a></li>
     </ul>
     <div class="hamburger" aria-label="Open menu" role="button" tabindex="0" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -198,8 +208,8 @@
         This holiday season, give someone the gift of art.
       </p>
       <div class="hero-actions">
-        <a href="pages/gallery.html" class="btn-primary">See My Art</a>
-        <a href="https://shop.apekshadarbari.com" class="btn-secondary">Visit the shop</a>
+        <a href="https://shop.apekshadarbari.com/art-shop/originals" class="btn-primary">See My Art</a>
+        <a href="pages/exhibitions.html" class="btn-secondary">Events &amp; Exhibitions</a>
       </div>
     </div>
   </section>
@@ -231,7 +241,7 @@
   <section class="holiday-pieces" id="holiday-originals">
     <div class="container">
       <span class="section-eyebrow">Original paintings</span>
-      <h2 class="section-title">Ready to <em>come home</em></h2>
+      <h2 class="section-title">Bring art <em>into your home</em></h2>
       <p class="section-body">Every original is varnished and arrives with a certificate of authenticity.</p>
       <div class="piece-grid">
         <a href="https://shop.apekshadarbari.com/art-shop/p/tender" class="piece-card fade-up">
@@ -262,34 +272,78 @@
           <p class="piece-line">Some depths are alluring even when there's nothing to catch you.</p>
           <p class="piece-price">$390 CAD</p>
         </a>
-        <a href="https://shop.apekshadarbari.com/art-shop/p/apparent" class="piece-card fade-up">
-          <div class="piece-img"><img src="assets/holiday/apparent.jpg" alt="Apparent, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
-          <h3 class="piece-name">Apparent</h3>
-          <p class="piece-meta">Original · 12 x 16 in</p>
-          <p class="piece-line">What do you see?</p>
-          <p class="piece-price">$550 CAD</p>
-        </a>
-        <a href="https://shop.apekshadarbari.com/art-shop/p/splunk" class="piece-card fade-up">
-          <div class="piece-img"><img src="assets/holiday/splunk.jpg" alt="Splunk, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
-          <h3 class="piece-name">Splunk</h3>
-          <p class="piece-meta">Original · 11 x 14 in</p>
-          <p class="piece-line">Because that is what this sounds like in my head.</p>
-          <p class="piece-price">$330 CAD</p>
-        </a>
-        <a href="https://shop.apekshadarbari.com/art-shop/p/ripples" class="piece-card fade-up">
-          <div class="piece-img"><img src="assets/holiday/ripples.jpg" alt="Ripples, an original abstract acrylic painting by Apeksha Darbari" loading="lazy" /></div>
-          <h3 class="piece-name">Ripples</h3>
-          <p class="piece-meta">Original · 12 x 16 in</p>
-          <p class="piece-line">Dreamy waves. Dancing water. Ripples of energy.</p>
-          <p class="piece-price">$390 CAD</p>
-        </a>
-        <div class="piece-more fade-up">
-          <p>See every original in the shop.</p>
-          <a href="https://shop.apekshadarbari.com/art-shop/originals" class="btn-primary">See all originals</a>
-        </div>
       </div>
       <div class="holiday-btns">
-        <a href="https://shop.apekshadarbari.com" class="btn-secondary">Shop gifts</a>
+        <a href="https://shop.apekshadarbari.com/art-shop/originals" class="btn-secondary">See all originals</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="about" id="meet-apeksha" style="background: var(--slate);">
+    <div class="about-grid">
+      <div class="about-image-wrap fade-up">
+        <div class="about-image-accent"></div>
+        <img
+          src="assets/20250921_photoshoot_apeksha_darbari-11.jpg"
+          alt="Apeksha Darbari, artist and therapeutic arts practitioner"
+          loading="lazy"
+        />
+      </div>
+      <div class="about-text fade-up">
+        <span class="section-eyebrow">Meet Apeksha</span>
+        <h2 class="section-title">Creating spaces for the<br>woman <em>I used to be</em></h2>
+        <p class="section-body">
+          The cost of building a life we did not intentionally choose is steeper than we let ourselves believe. A life lacking the space to breathe, the bandwidth to process, or the safety to be. The life that led me to burning out and a late neurodivergent diagnosis that made me see why. That is when I decided, I am not going to start a new chapter. I will rewrite the whole book.
+        </p>
+        <div class="about-poem">
+          My life is to honour my nature,<br>
+          To relish the fruit from my tree,<br>
+          For that is all I have to offer,<br>
+          To always be more of me.
+        </div>
+        <p class="section-body">
+          I'm Apeksha, an abstract artist, a certified Therapeutic Arts Practitioner, and many other things but primarily, the woman building spaces where women stop performing and start being. A safe space for the woman who is the safe space for everyone else but has no one who is hers. I'm building a community where she can tap into her body and out of her mind into the present moment by creating art around others like her. I'm creating what I needed (and still do).
+        </p>
+        <br>
+        <div class="btn-row">
+          <a href="pages/about.html" class="btn-secondary">Read the full story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- EVENTS & EXHIBITIONS -->
+  <section class="home-events" id="events">
+    <div class="container">
+      <span class="section-eyebrow">Seen in person</span>
+      <h2 class="section-title">Events <em>&amp; Exhibitions</em></h2>
+      <p class="section-body">Where the paintings have left the studio and met people, in Vancouver this year.</p>
+      <div class="ev-grid">
+        <a href="pages/exhibitions.html" class="ev-card fade-up">
+          <div class="ev-img"><img src="assets/exhibitions/cc-03.jpg" alt="Apeksha Darbari at the Concrete &amp; Canvas gala, standing beside her paintings" loading="lazy" /></div>
+          <h3 class="ev-name">Concrete &amp; Canvas</h3>
+          <p class="ev-meta">Featured artist · October 8</p>
+        </a>
+        <a href="pages/exhibitions.html" class="ev-card fade-up">
+          <div class="ev-img"><img src="assets/exhibitions/alive-booth-1.jpg" alt="Apeksha Darbari at her ALIVE booth at Housing Central 2026" loading="lazy" /></div>
+          <h3 class="ev-name">ALIVE at Housing Central</h3>
+          <p class="ev-meta">Art expo · November 18</p>
+        </a>
+        <a href="pages/exhibitions.html" class="ev-card fade-up">
+          <div class="ev-img"><img src="assets/exhibitions/slice-colour-grey.jpg" alt="Apeksha Darbari beside her painting Homesick at Slice of Life Gallery" loading="lazy" /></div>
+          <h3 class="ev-name">Slice of Life Gallery</h3>
+          <p class="ev-meta">Three collective shows</p>
+        </a>
+        <a href="pages/exhibitions.html" class="ev-card fade-up">
+          <div class="ev-img"><img src="assets/exhibitions/bard-on-the-beach.jpg" alt="Apeksha Darbari at her table at the Athena Collective x Bard on the Beach Summer Marketplace" loading="lazy" style="object-position:15% 50%" /></div>
+          <h3 class="ev-name">Bard on the Beach</h3>
+          <p class="ev-meta">Summer Marketplace · August 29</p>
+        </a>
+      </div>
+      <div class="holiday-btns">
+        <a href="pages/exhibitions.html" class="btn-secondary">See more</a>
       </div>
     </div>
   </section>
@@ -327,42 +381,6 @@
       </div>
     </div>
   </section>
-
-  <!-- ABOUT PREVIEW -->
-  <section class="about" id="meet-apeksha" style="background: var(--slate);">
-    <div class="about-grid">
-      <div class="about-image-wrap fade-up">
-        <div class="about-image-accent"></div>
-        <img
-          src="assets/20250921_photoshoot_apeksha_darbari-11.jpg"
-          alt="Apeksha Darbari, artist and therapeutic arts practitioner"
-          loading="lazy"
-        />
-      </div>
-      <div class="about-text fade-up">
-        <span class="section-eyebrow">Meet Apeksha</span>
-        <h2 class="section-title">Creating spaces for the<br>woman <em>I used to be</em></h2>
-        <p class="section-body">
-          The cost of building a life we did not intentionally choose is steeper than we let ourselves believe. A life lacking the space to breathe, the bandwidth to process, or the safety to be. The life that led me to burning out and a late neurodivergent diagnosis that made me see why. That is when I decided, I am not going to start a new chapter. I will rewrite the whole book.
-        </p>
-        <div class="about-poem">
-          My life is to honour my nature,<br>
-          To relish the fruit from my tree,<br>
-          For that is all I have to offer,<br>
-          To always be more of me.
-        </div>
-        <p class="section-body">
-          I'm Apeksha, an abstract artist, a certified Therapeutic Arts Practitioner, and many other things but primarily, the woman building spaces where women stop performing and start being. A safe space for the woman who is the safe space for everyone else but has no one who is hers. I'm building a community where she can tap into her body and out of her mind into the present moment by creating art around others like her. I'm creating what I needed (and still do).
-        </p>
-        <br>
-        <div class="btn-row">
-          <a href="pages/about.html" class="btn-secondary">Read the full story</a>
-          <a href="pages/gallery.html" class="btn-secondary">See the gallery</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
 
   <!-- WORKSHOPS PREVIEW -->
   <section class="workshops" style="background: var(--midnight);">
@@ -445,12 +463,12 @@
       <div>
         <p class="footer-heading">Navigate</p>
         <ul class="footer-links">
-          <li><a href="pages/workshops.html">Workshops</a></li>
-          <li><a href="pages/gallery.html">Gallery</a></li>
-          <li class="studio-link"><a href="pages/studio.html">From the Studio</a></li>
-          <li class="shop-link" style="display:none"><a href="https://shop.apekshadarbari.com">Shop</a></li>
+          <li class="shop-link"><a href="https://shop.apekshadarbari.com">Shop</a></li>
           <li><a href="pages/about.html">The Artist</a></li>
-          <li><a href="pages/poetry.html">Rhymes & Ramblings</a></li>
+          <li><a href="pages/exhibitions.html">Events &amp; Exhibitions</a></li>
+          <li><a href="pages/workshops.html">Workshops</a></li>
+          <li><a href="pages/poetry.html">Rhymes &amp; Ramblings</a></li>
+          <li class="studio-link"><a href="pages/studio.html">From the Studio</a></li>
         </ul>
       </div>
       <div>

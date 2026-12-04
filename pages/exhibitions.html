@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@300;400;600&family=Kalam:wght@400;700&display=swap" />
   <style>
-    .ex-intro{max-width:900px;font-family:var(--font-display);font-style:italic;font-size:1.2rem;color:rgba(242,224,215,0.72);line-height:1.9;margin-top:1.75rem}
+    .ex-intro{max-width:1100px;text-wrap:balance;font-family:var(--font-display);font-style:italic;font-size:clamp(0.95rem,1.5vw,1.1rem);color:rgba(242,224,215,0.72);line-height:1.9;margin-top:1.75rem}
     .ex-strip{max-width:1060px;margin:0 auto 6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;border-top:1px solid rgba(53,57,76,0.2);border-bottom:1px solid rgba(53,57,76,0.2);padding:2rem 0}
     .ex-strip div{text-align:center;padding:0 0.5rem}
     .ex-strip .d{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--clay)}
@@ -47,6 +47,16 @@
     .ex-center img{display:block;width:100%;height:auto;box-shadow:0 18px 36px rgba(20,22,30,0.35)}
     .ex-center .feature img{box-shadow:0 28px 56px rgba(20,22,30,0.5)}
     @media(max-width:720px){.ex-center{display:flex;flex-direction:column}.ex-center .col{display:contents}.ex-center .feature{order:-1}}
+    .ex-trio{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:2.5rem;align-items:center}
+    .ex-trio figure{margin:0}
+    .ex-trio img{display:block;width:100%;height:auto;box-shadow:0 18px 36px rgba(20,22,30,0.35)}
+    .ex-trio .feature img{box-shadow:0 28px 56px rgba(20,22,30,0.5)}
+    .ex-trio figcaption{margin-top:1.5rem;text-align:center;display:flex;flex-direction:column;gap:0.3rem}
+    .ex-trio .t{font-family:var(--font-display);font-size:1.25rem;color:var(--midnight)}
+    .ex-trio .dt{font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--clay)}
+    .ex-trio .p{font-size:0.8rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-muted);margin-top:0.6rem}
+    .ex-trio .l{font-family:var(--font-display);font-style:italic;color:var(--text-muted);line-height:1.6;font-size:0.98rem}
+    @media(max-width:720px){.ex-trio{grid-template-columns:1fr;gap:3.5rem}}
     .ex-credit{text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1.5rem}
     .ex-band{background:var(--slate)}
     .ex-close{max-width:620px;margin:0 auto;text-align:center;padding:2rem 2rem 8rem}
@@ -61,14 +71,13 @@
       <img src="../assets/branding/02_Logotype (with tagline)/apeksha-darbari_logotype-tagline_slate.svg" alt="Apeksha Darbari | Art &amp; Living" />
     </a>
     <ul class="nav-links">
-      <li><a href="../pages/gallery.html">Gallery</a></li>
-      <li><a href="../pages/workshops.html">Workshops</a></li>
+      <li class="shop-link"><a href="https://shop.apekshadarbari.com">Shop</a></li>
       <li><a href="../pages/about.html">The Artist</a></li>
-      <li class="studio-link"><a href="../pages/studio.html">From the Studio</a></li>
-      <li class="shop-link" style="display:none"><a href="https://shop.apekshadarbari.com">Shop</a></li>
-      <li><a href="../pages/poetry.html">Rhymes & Ramblings</a></li>
+      <li><a href="../pages/exhibitions.html">Events &amp; Exhibitions</a></li>
+      <li><a href="../pages/workshops.html">Workshops</a></li>
+      <li><a href="../pages/poetry.html">Rhymes &amp; Ramblings</a></li>
       <li><a href="../pages/contact.html">Say Hi</a></li>
-      <li><a href="https://shop.apekshadarbari.com" class="nav-cta">Visit the Shop</a></li>
+      <li class="studio-link"><a href="../pages/studio.html">From the Studio</a></li>
     </ul>
     <div class="hamburger" aria-label="Open menu" role="button" tabindex="0" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -90,7 +99,7 @@
     <div class="ex-strip">
       <div><div class="d">Nov 18</div><div class="n">ALIVE</div><div class="r">Housing Central 2026</div></div>
       <div><div class="d">Oct 8</div><div class="n">Concrete &amp; Canvas</div><div class="r">Featured artist, Founding Edition Gala</div></div>
-      <div><div class="d">Sept 11–21</div><div class="n">Colour – Grey</div><div class="r">Slice of Life Gallery Collective Show, feature artist</div></div>
+      <div><div class="d">Jul 24 – Oct 5</div><div class="n">Slice of Life Gallery</div><div class="r">Three collective shows</div></div>
       <div><div class="d">Aug 29</div><div class="n">Athena Collective &times; Bard on the Beach</div><div class="r">Summer Marketplace with local women entrepreneurs</div></div>
     </div>
     <div class="ex-event">
@@ -129,9 +138,20 @@
       </div>
     </div>
     <div class="ex-event">
-      <div class="ex-head"><span class="section-eyebrow">Slice of Life Gallery Collective Show</span><h2 class="ex-title">Colour – Grey</h2><p class="ex-meta">September 11–21, 2026 · Slice, Vancouver</p><p class="ex-note">I was a feature artist and showed Homesick: “A longing for a home you know must exist because you know what it feels like. You’ve just never felt it.”</p></div>
-      <div class="ex-grid single">
-        <figure><img src="../assets/exhibitions/slice-colour-grey.jpg" alt="Apeksha Darbari beside her painting Homesick at the Slice exhibition Colour – Grey" loading="lazy" /></figure>
+      <div class="ex-head"><span class="section-eyebrow">Collective Shows · 2026</span><h2 class="ex-title">Slice of Life Gallery</h2><p class="ex-meta">July – October 2026 · Slice, Vancouver</p><p class="ex-note">Three collective shows at Slice of Life Gallery this year. I showed one painting in each: Profane, Homesick and Scandal.</p></div>
+      <div class="ex-trio">
+        <figure>
+          <img src="../assets/originals/Profane.jpg" alt="Profane, an abstract painting by Apeksha Darbari, shown at the Slice show Chaos – Thick" loading="lazy" />
+          <figcaption><span class="t">Chaos – Thick</span><span class="dt">July 24 – August 3</span><span class="p">Profane</span><span class="l">&ldquo;You call my sacred rage blasphemy, thinking the gods are on your side.&rdquo;</span></figcaption>
+        </figure>
+        <figure class="feature">
+          <img src="../assets/exhibitions/slice-colour-grey.jpg" alt="Apeksha Darbari beside her painting Homesick at the Slice exhibition Colour – Grey" loading="lazy" />
+          <figcaption><span class="t">Colour – Grey</span><span class="dt">September 11–21 · Feature artist</span><span class="p">Homesick</span><span class="l">&ldquo;A longing for a home you know must exist because you know what it feels like. You’ve just never felt it.&rdquo;</span></figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/originals/Scandal.jpg" alt="Scandal, an abstract painting by Apeksha Darbari, shown at the Slice show 19+ Mature Content" loading="lazy" />
+          <figcaption><span class="t">19+ Mature Content</span><span class="dt">September 25 – October 5</span><span class="p">Scandal</span><span class="l">&ldquo;No? You don’t think so? Tell me more.&rdquo;</span></figcaption>
+        </figure>
       </div>
     </div>
     <div class="ex-event">
@@ -156,12 +176,12 @@
       <div>
         <p class="footer-heading">Navigate</p>
         <ul class="footer-links">
-          <li><a href="../pages/workshops.html">Workshops</a></li>
-          <li><a href="../pages/gallery.html">Gallery</a></li>
-          <li class="studio-link"><a href="../pages/studio.html">From the Studio</a></li>
-          <li class="shop-link" style="display:none"><a href="https://shop.apekshadarbari.com">Shop</a></li>
+          <li class="shop-link"><a href="https://shop.apekshadarbari.com">Shop</a></li>
           <li><a href="../pages/about.html">The Artist</a></li>
-          <li><a href="../pages/poetry.html">Rhymes & Ramblings</a></li>
+          <li><a href="../pages/exhibitions.html">Events &amp; Exhibitions</a></li>
+          <li><a href="../pages/workshops.html">Workshops</a></li>
+          <li><a href="../pages/poetry.html">Rhymes &amp; Ramblings</a></li>
+          <li class="studio-link"><a href="../pages/studio.html">From the Studio</a></li>
         </ul>
       </div>
       <div>
