@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Exhibitions & Events · Apeksha Darbari | Art & Living</title>
+  <title>Events & Exhibitions · Apeksha Darbari | Art & Living</title>
   <meta name="description" content="Where Apeksha Darbari has shown her abstract paintings in Vancouver in 2026: the Concrete &amp; Canvas gala, ALIVE at Housing Central, Colour – Grey at Slice, and Bard on the Beach." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Apeksha Darbari | Art &amp; Living" />
   <meta property="og:url" content="https://apekshadarbari.com/pages/exhibitions" />
   <link rel="canonical" href="https://apekshadarbari.com/pages/exhibitions" />
-  <meta property="og:title" content="Exhibitions & Events · Apeksha Darbari | Art &amp; Living" />
+  <meta property="og:title" content="Events & Exhibitions · Apeksha Darbari | Art &amp; Living" />
   <meta property="og:description" content="Galas, group shows and markets where Apeksha Darbari has shown her abstract paintings in Vancouver." />
   <meta property="og:image" content="https://apekshadarbari.com/assets/originals/Eve.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -41,6 +41,12 @@
     .ex-grid.duo{columns:2 320px;max-width:900px;margin:0 auto}
     .ex-grid figure{margin:0 0 1.5rem;break-inside:avoid}
     .ex-grid img{display:block;width:100%;height:auto;box-shadow:0 18px 36px rgba(20,22,30,0.35)}
+    .ex-center{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:1.5rem;align-items:center}
+    .ex-center .col{display:flex;flex-direction:column;gap:1.5rem}
+    .ex-center figure{margin:0}
+    .ex-center img{display:block;width:100%;height:auto;box-shadow:0 18px 36px rgba(20,22,30,0.35)}
+    .ex-center .feature img{box-shadow:0 28px 56px rgba(20,22,30,0.5)}
+    @media(max-width:720px){.ex-center{display:flex;flex-direction:column}.ex-center .col{display:contents}.ex-center .feature{order:-1}}
     .ex-credit{text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1.5rem}
     .ex-band{background:var(--slate)}
     .ex-close{max-width:620px;margin:0 auto;text-align:center;padding:2rem 2rem 8rem}
@@ -73,7 +79,7 @@
     <div class="page-hero-inner">
       <span class="section-eyebrow">Seen in Person</span>
       <h1 class="section-title" style="font-size: clamp(2.75rem, 6vw, 5rem);">
-        Exhibitions <em>&amp; Events</em>
+        Events <em>&amp; Exhibitions</em>
       </h1>
       <p class="ex-intro">I painted for the first time about two years ago. After repeated burnout and a late ADHD diagnosis, it is how I started coming back to my body. I painted relentlessly the first year and poured my heart, and so much more, out and onto the canvas.</p>
       <p class="ex-intro" style="margin-top:1.25rem">This year that work left the studio and met the world. These are some of the events and exhibitions I am grateful to have been a part of in the last few months.</p>
@@ -84,42 +90,55 @@
     <div class="ex-strip">
       <div><div class="d">Nov 18</div><div class="n">ALIVE</div><div class="r">Housing Central 2026</div></div>
       <div><div class="d">Oct 8</div><div class="n">Concrete &amp; Canvas</div><div class="r">Featured artist, Founding Edition Gala</div></div>
-      <div><div class="d">Sept 11–21</div><div class="n">Colour – Grey</div><div class="r">Slice group exhibition, feature artist</div></div>
+      <div><div class="d">Sept 11–21</div><div class="n">Colour – Grey</div><div class="r">Slice of Life Gallery Collective Show, feature artist</div></div>
       <div><div class="d">Aug 29</div><div class="n">Bard on the Beach</div><div class="r">Athena Collective Marketplace</div></div>
     </div>
     <div class="ex-event">
       <div class="ex-head"><span class="section-eyebrow">Featured artist · Founding Edition Gala</span><h2 class="ex-title">Concrete &amp; Canvas</h2><p class="ex-meta">October 8, 2026 · CO-FUNCTION, Vancouver</p><p class="ex-note">The first Concrete &amp; Canvas brought Vancouver’s design, construction and arts communities into one room. My paintings hung together on a lit wall, and I spent the evening talking with whoever stopped to look about how each one came to be.</p></div>
-      <div class="ex-grid ">
-        <figure><img src="../assets/exhibitions/cc-02.jpg" alt="Guests in front of my paintings at the Concrete &amp; Canvas gala" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-03.jpg" alt="At the Concrete &amp; Canvas gala, standing beside my pour paintings" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-01.jpg" alt="Two guests looking closely at my paintings" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-09.jpg" alt="A guest gesturing toward my paintings at the gala" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-04.jpg" alt="Gala guests in conversation in front of my work" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-05.jpg" alt="Talking with a guest about the paintings" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-06.jpg" alt="My paintings on the wall at Concrete &amp; Canvas" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-07.jpg" alt="Visitors studying the paintings" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/cc-08.jpg" alt="Angled view of my paintings among the other artists at the gala" loading="lazy" /></figure>
+      <div class="ex-center">
+        <div class="col l">
+          <figure><img src="../assets/exhibitions/cc-02.jpg" alt="Guests in front of my paintings at the Concrete &amp; Canvas gala" loading="lazy" /></figure>
+          <figure><img src="../assets/exhibitions/cc-04.jpg" alt="Gala guests in conversation in front of my work" loading="lazy" /></figure>
+          <figure><img src="../assets/exhibitions/cc-07.jpg" alt="Visitors studying the paintings" loading="lazy" /></figure>
+        </div>
+        <div class="col c">
+          <figure><img src="../assets/exhibitions/cc-09.jpg" alt="A guest gesturing toward my paintings at the gala" loading="lazy" /></figure>
+          <figure class="feature"><img src="../assets/exhibitions/cc-03.jpg" alt="Apeksha Darbari at the Concrete &amp; Canvas gala, standing beside her pour paintings" loading="lazy" /></figure>
+          <figure><img src="../assets/exhibitions/cc-08.jpg" alt="Angled view of my paintings among the other artists at the gala" loading="lazy" /></figure>
+        </div>
+        <div class="col r">
+          <figure><img src="../assets/exhibitions/cc-05.jpg" alt="Talking with a guest about the paintings" loading="lazy" /></figure>
+          <figure><img src="../assets/exhibitions/cc-06.jpg" alt="My paintings on the wall at Concrete &amp; Canvas" loading="lazy" /></figure>
+          <figure><img src="../assets/exhibitions/cc-01.jpg" alt="Two guests looking closely at my paintings" loading="lazy" /></figure>
+        </div>
       </div>
       <p class="ex-credit">Photography: Angelina Yurchenko (@you.nova) and Diego Dorantes</p>
     </div>
     <div class="ex-event">
       <div class="ex-head"><span class="section-eyebrow">Art Expo · Housing Central 2026</span><h2 class="ex-title">ALIVE</h2><p class="ex-meta">November 18, 2026 · Sheraton Wall Centre, Vancouver</p><p class="ex-note">ALIVE is the art expo at the Housing Central conference, curated by Olivier Salvas of BCNPHA around one question: what does it mean to feel truly alive? Home, connection, belonging, community. I took a booth with originals, prints, ornaments and cards, among people who work in BC’s housing sector every day.</p></div>
-      <div class="ex-grid ">
-        <figure><img src="../assets/exhibitions/alive-booth-1.jpg" alt="Apeksha Darbari at her ALIVE booth at Housing Central 2026" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/alive-booth-2.jpg" alt="The Art &amp; Living booth at ALIVE" loading="lazy" /></figure>
-        <figure><img src="../assets/exhibitions/alive-booth-3.jpg" alt="Apeksha Darbari and her sister at the ALIVE booth" loading="lazy" /></figure>
+      <div class="ex-center">
+        <div class="col l">
+          <figure><img src="../assets/exhibitions/alive-booth-2.jpg" alt="The Art &amp; Living booth at ALIVE" loading="lazy" /></figure>
+        </div>
+        <div class="col c">
+          <figure class="feature"><img src="../assets/exhibitions/alive-booth-1.jpg" alt="Apeksha Darbari at her ALIVE booth at Housing Central 2026" loading="lazy" /></figure>
+        </div>
+        <div class="col r">
+          <figure><img src="../assets/exhibitions/alive-booth-3.jpg" alt="Apeksha Darbari and her sister at the ALIVE booth" loading="lazy" /></figure>
+        </div>
       </div>
     </div>
     <div class="ex-event">
-      <div class="ex-head"><span class="section-eyebrow">Feature artist · Group exhibition</span><h2 class="ex-title">Colour – Grey</h2><p class="ex-meta">September 11–21, 2026 · Slice, Vancouver</p><p class="ex-note">A group exhibition at Slice, with the brief of working in and around grey. I showed Homesick.</p></div>
+      <div class="ex-head"><span class="section-eyebrow">Slice of Life Gallery Collective Show</span><h2 class="ex-title">Colour – Grey</h2><p class="ex-meta">September 11–21, 2026 · Slice, Vancouver</p><p class="ex-note">I was a feature artist and showed Homesick: “A longing for a home you know must exist because you know what it feels like. You’ve just never felt it.”</p></div>
       <div class="ex-grid single">
         <figure><img src="../assets/exhibitions/slice-colour-grey.jpg" alt="Apeksha Darbari beside her painting Homesick at the Slice exhibition Colour – Grey" loading="lazy" /></figure>
       </div>
     </div>
     <div class="ex-event">
       <div class="ex-head"><span class="section-eyebrow">Athena Collective Marketplace</span><h2 class="ex-title">Bard on the Beach</h2><p class="ex-meta">August 29, 2026 · Vanier Park, Vancouver</p><p class="ex-note">A one day outdoor marketplace around the Bard on the Beach performances. Originals on easels, signed framed prints, bookmarks and cards, and a lot of conversations before curtain.</p></div>
-      <div class="ex-grid single">
+      <div class="ex-grid duo">
         <figure><img src="../assets/exhibitions/bard-on-the-beach.jpg" alt="Apeksha Darbari at her table at Bard on the Beach" loading="lazy" /></figure>
+        <figure><img src="../assets/exhibitions/bard-on-the-beach-2.jpg" alt="The Art &amp; Living table at Bard on the Beach, with originals, prints, bookmarks and cards" loading="lazy" /></figure>
       </div>
     </div>
   </section>
