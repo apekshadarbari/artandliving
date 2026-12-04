@@ -966,3 +966,18 @@ section[style*="var(--slate)"] .section-eyebrow {
   .hero-carousel .hero-slide.portrait img { display: none; }
   .hero-carousel .hero-slide.portrait::before { inset: 0; filter: none; background-position: center; }
 }
+
+/* Licensing band (homepage) */
+.licensing-band { background: var(--midnight); padding: 3.5rem 2rem; }
+.licensing-inner { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: center; }
+.licensing-text .section-title { color: var(--slate); margin-bottom: 1rem; }
+.licensing-text .section-title em { color: var(--clay); }
+.licensing-text p { color: rgba(242,224,215,0.78); font-size: 0.98rem; line-height: 1.8; margin-bottom: 1.75rem; max-width: 420px; }
+.licensing-text .btn-primary { background: var(--clay); color: var(--white); border: none; }
+.licensing-text .btn-primary:hover { background: #d4694d; }
+.licensing-img img { display: block; width: 100%; height: auto; box-shadow: 0 18px 40px rgba(0,0,0,0.4); }
+@media (max-width: 820px) {
+  .licensing-band { padding: 3rem 1.25rem; }
+  .licensing-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .licensing-img { order: -1; }
+}
